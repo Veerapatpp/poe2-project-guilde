@@ -43,3 +43,15 @@ Campaign content lives in `src/data/acts/*.json` (types in `src/types/PoeTypes.t
 See the Notion plan "PoE2 Companion — Daily Keystone" (Day 1 to launch day, 11 Dec 2026).
 
 Known risk for Day 6 (PWA): `vite-plugin-pwa` listed Vite 7 as its highest supported peer when Vite 8 came out. Check that its latest release supports Vite 8 before adding it.
+
+## Features (Day 3–7)
+
+- **Timer**: run history, best run, split delta vs best, Space key to split
+- **Resistance tracker** (`/:lang/tools`): per character, campaign penalty per stage. The penalty numbers in `src/data/resistance.json` are unverified community estimates (`verified: false`).
+- **i18n** (en / th / ja): language lives in the URL (`/en/...`). Messages in `src/i18n/`; `npm run check:i18n` checks that all three files have the same keys.
+- **PWA / offline**: `public/sw.js` (hand-written), `public/manifest.webmanifest`. Offline behavior has not been tested in a real browser yet.
+- **Builds**: local build notes with share links (`?import=` code); no server involved.
+
+## Home-page screenshot
+
+CI (`.github/workflows/ci.yml`) builds the app and uploads one screenshot of the home page as the `home-screenshot` artifact. The screenshot script seeds localStorage with sample data, so it shows the dashboard rendering, not real usage. Locally: `npm run build && npx vite preview`, then `node scripts/screenshot-home.mjs` (needs `playwright`).
