@@ -1,10 +1,11 @@
+import { ResistancePanel } from "../components/ResistancePanel";
 import { Timer } from "../components/Timer";
 
 export const Tools = () => {
     return (
-        <div className="space-y-6">
+        <div className="space-y-8">
             <Timer />
-            <p className="text-zinc-400">Resistance tracker is coming soon.</p>
+            <ResistancePanel />
         </div>
     );
 };

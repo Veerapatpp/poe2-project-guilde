@@ -1,0 +1,16 @@
+{
+  "cap": 75,
+  "verified": false,
+  "note": {
+    "en": "Estimated from community posts: about -10% to fire, cold and lightning per act. Not confirmed in game; edit src/data/resistance.json when you see the real numbers.",
+    "th": "ประมาณจากโพสต์ของชุมชน: ลดประมาณ -10% ต่อ Act กับไฟ น้ำแข็ง และสายฟ้า ยังไม่ยืนยันในเกม ถ้าเห็นตัวเลขจริงให้แก้ที่ src/data/resistance.json",
+    "ja": "コミュニティの投稿からの推定値: 火・冷気・雷に Act ごとに約 -10%。ゲーム内では未確認です。実際の数値を確認したら src/data/resistance.json を修正してください。"
+  },
+  "stages": [
+    { "id": "act1", "label": { "en": "Act 1" }, "penalty": 0 },
+    { "id": "act2", "label": { "en": "Act 2" }, "penalty": 10 },
+    { "id": "act3", "label": { "en": "Act 3" }, "penalty": 20 },
+    { "id": "act4", "label": { "en": "Act 4" }, "penalty": 30 },
+    { "id": "endgame", "label": { "en": "Endgame", "th": "เอนด์เกม", "ja": "エンドゲーム" }, "penalty": 60 }
+  ]
+}

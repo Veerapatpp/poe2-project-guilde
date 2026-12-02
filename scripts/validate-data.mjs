@@ -91,6 +91,31 @@ for (const file of readdirSync(ACTS_DIR).filter((name) => name.endsWith(".json")
   }
 }
 
+// --- resistance.json ---
+// Keep in sync with ELEMENTS in src/types/ResistanceTypes.ts (only the cap and stages are checked here).
+try {
+  const resistance = JSON.parse(readFileSync(new URL("../src/data/resistance.json", import.meta.url), "utf8"));
+  const where = (path) => `resistance.json: ${path}`;
+  if (!Number.isInteger(resistance.cap) || resistance.cap < 1) errors.push(where("cap must be a positive integer"));
+  if (typeof resistance.verified !== "boolean") errors.push(where("verified must be boolean"));
+  else if (!resistance.verified) unverified += 1;
+  if (!isText(resistance.note)) errors.push(where("note.en is required"));
+  if (!Array.isArray(resistance.stages) || resistance.stages.length === 0) errors.push(where("stages must be a non-empty array"));
+  else {
+    const stageIds = new Set();
+    resistance.stages.forEach((stage, index) => {
+      const path = `stages[${index}]`;
+      if (typeof stage.id !== "string" || stage.id === "") errors.push(where(`${path}.id is required`));
+      else if (stageIds.has(stage.id)) errors.push(where(`duplicate stage id "${stage.id}"`));
+      else stageIds.add(stage.id);
+      if (!isText(stage.label)) errors.push(where(`${path}.label.en is required`));
+      if (!Number.isInteger(stage.penalty) || stage.penalty < 0) errors.push(where(`${path}.penalty must be an integer >= 0`));
+    });
+  }
+} catch (error) {
+  errors.push(`resistance.json: cannot read (${error.message})`);
+}
+
 if (RELEASE && thirdParty > 0) errors.push(`--release: ${thirdParty} item(s) are still copied from a third party (origin is not "own")`);
 
 if (errors.length > 0) {
