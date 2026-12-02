@@ -1,5 +1,6 @@
 import { ActSection } from "../components/ActSection";
 import { acts } from "../data";
+import { useT } from "../lib/useT";
 import { useCampaignStore } from "../stores/useCampaignStore";
 import type { Act } from "../types/PoeTypes";
 
@@ -13,6 +14,7 @@ const sources = [
 ];
 
 export const Campaign = () => {
+    const t = useT();
     const progress = useCampaignStore((state) => state.progress);
     const hideCompleted = useCampaignStore((state) => state.hideCompleted);
     const toggle = useCampaignStore((state) => state.toggle);
@@ -28,7 +30,7 @@ export const Campaign = () => {
                     onChange={(event) => setHideCompleted(event.target.checked)}
                     className="size-5 accent-amber-500"
                 />
-                Hide completed
+                {t("campaign.hideCompleted")}
             </label>
 
             {acts.map((act) => (
@@ -44,7 +46,7 @@ export const Campaign = () => {
 
             {sources.length > 0 && (
                 <p className="text-xs text-zinc-500">
-                    Quest data from{" "}
+                    {t("campaign.dataFrom")}{" "}
                     {sources.map((source, index) => (
                         <span key={source.url}>
                             {index > 0 && ", "}
@@ -55,7 +57,7 @@ export const Campaign = () => {
                             <a href={source.licenseUrl} className="underline" target="_blank" rel="noreferrer">
                                 {source.license}
                             </a>
-                            ). Not checked in game yet; items marked unverified may be wrong.
+                            ). {t("campaign.unverifiedNote")}
                         </span>
                     ))}
                 </p>
