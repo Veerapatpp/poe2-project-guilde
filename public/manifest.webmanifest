@@ -1,0 +1,15 @@
+{
+    "name": "PoE2 Companion",
+    "short_name": "PoE2 Companion",
+    "description": "Campaign checklist, timer, resistance tracker and build notes for Path of Exile 2.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#18181b",
+    "theme_color": "#18181b",
+    "icons": [
+        { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}
