@@ -11,8 +11,8 @@
       "name": {
         "en": "Renly (after killing The Miller)"
       },
-      "notes": {
-        "en": "Zone: Clearfell Encampment"
+      "zone": {
+        "en": "Clearfell Encampment"
       },
       "rewards": [
         {
@@ -30,8 +30,8 @@
       "name": {
         "en": "Beira of the Rotten Pack"
       },
-      "notes": {
-        "en": "Zone: Clearfell"
+      "zone": {
+        "en": "Clearfell"
       },
       "rewards": [
         {
@@ -42,15 +42,16 @@
         }
       ],
       "origin": "own",
-      "verified": true
+      "verified": true,
+      "permanent": true
     },
     {
       "id": "act1-q-campsite",
       "name": {
         "en": "Campsite"
       },
-      "notes": {
-        "en": "Zone: Clearfell"
+      "zone": {
+        "en": "Clearfell"
       },
       "rewards": [
         {
@@ -68,8 +69,8 @@
       "name": {
         "en": "The Devourer"
       },
-      "notes": {
-        "en": "Zone: The Mud Burrow"
+      "zone": {
+        "en": "The Mud Burrow"
       },
       "rewards": [
         {
@@ -87,8 +88,8 @@
       "name": {
         "en": "Renly (after killing The Devourer)"
       },
-      "notes": {
-        "en": "Zone: Clearfell Encampment"
+      "zone": {
+        "en": "Clearfell Encampment"
       },
       "rewards": [
         {
@@ -106,8 +107,8 @@
       "name": {
         "en": "Areagne, the Forgotten Witch"
       },
-      "notes": {
-        "en": "Zone: The Grelwood"
+      "zone": {
+        "en": "The Grelwood"
       },
       "rewards": [
         {
@@ -125,8 +126,8 @@
       "name": {
         "en": "Brambleghast"
       },
-      "notes": {
-        "en": "Zone: The Grelwood"
+      "zone": {
+        "en": "The Grelwood"
       },
       "rewards": [
         {
@@ -144,8 +145,8 @@
       "name": {
         "en": "The Rust King"
       },
-      "notes": {
-        "en": "Zone: The Red Vale"
+      "zone": {
+        "en": "The Red Vale"
       },
       "rewards": [
         {
@@ -163,8 +164,8 @@
       "name": {
         "en": "The Rotten Druid"
       },
-      "notes": {
-        "en": "Zone: The Grim Tangle"
+      "zone": {
+        "en": "The Grim Tangle"
       },
       "rewards": [
         {
@@ -182,8 +183,8 @@
       "name": {
         "en": "Sarcophagus"
       },
-      "notes": {
-        "en": "Zone: Cemetery of the Eternals"
+      "zone": {
+        "en": "Cemetery of the Eternals"
       },
       "rewards": [
         {
@@ -201,8 +202,8 @@
       "name": {
         "en": "Haunted Treasure"
       },
-      "notes": {
-        "en": "Zone: Tomb of the Consort"
+      "zone": {
+        "en": "Tomb of the Consort"
       },
       "rewards": [
         {
@@ -220,8 +221,8 @@
       "name": {
         "en": "Forgotten Riches"
       },
-      "notes": {
-        "en": "Zone: Mausoleum of the Praetor"
+      "zone": {
+        "en": "Mausoleum of the Praetor"
       },
       "rewards": [
         {
@@ -239,8 +240,8 @@
       "name": {
         "en": "Lachlann"
       },
-      "notes": {
-        "en": "Zone: Cemetery of the Eternals"
+      "zone": {
+        "en": "Cemetery of the Eternals"
       },
       "rewards": [
         {
@@ -258,8 +259,8 @@
       "name": {
         "en": "The Crowbell"
       },
-      "notes": {
-        "en": "Zone: Hunting Grounds"
+      "zone": {
+        "en": "Hunting Grounds"
       },
       "rewards": [
         {
@@ -276,15 +277,16 @@
         }
       ],
       "origin": "own",
-      "verified": true
+      "verified": true,
+      "permanent": true
     },
     {
       "id": "act1-q-dryadic-ritual",
       "name": {
         "en": "Dryadic Ritual"
       },
-      "notes": {
-        "en": "Zone: Hunting Grounds"
+      "zone": {
+        "en": "Hunting Grounds"
       },
       "rewards": [
         {
@@ -302,8 +304,8 @@
       "name": {
         "en": "The King in the Mists"
       },
-      "notes": {
-        "en": "Zone: Freythorn"
+      "zone": {
+        "en": "Freythorn"
       },
       "rewards": [
         {
@@ -314,15 +316,16 @@
         }
       ],
       "origin": "own",
-      "verified": true
+      "verified": true,
+      "permanent": true
     },
     {
       "id": "act1-q-return-una-s-lute-to-una",
       "name": {
         "en": "Return Una's Lute to Una"
       },
-      "notes": {
-        "en": "Zone: Ogham Farmlands"
+      "zone": {
+        "en": "Ogham Farmlands"
       },
       "rewards": [
         {
@@ -333,15 +336,16 @@
         }
       ],
       "origin": "own",
-      "verified": true
+      "verified": true,
+      "permanent": true
     },
     {
       "id": "act1-q-crop-circle",
       "name": {
         "en": "Crop Circle"
       },
-      "notes": {
-        "en": "Zone: Ogham Farmlands"
+      "zone": {
+        "en": "Ogham Farmlands"
       },
       "rewards": [
         {
@@ -359,8 +363,8 @@
       "name": {
         "en": "Return Renly's Tools"
       },
-      "notes": {
-        "en": "Zone: Ogham Village"
+      "zone": {
+        "en": "Ogham Village"
       },
       "rewards": [
         {
@@ -378,8 +382,8 @@
       "name": {
         "en": "Salvage Bench Chest"
       },
-      "notes": {
-        "en": "Zone: Ogham Village"
+      "zone": {
+        "en": "Ogham Village"
       },
       "rewards": [
         {
@@ -397,8 +401,8 @@
       "name": {
         "en": "Renly (exchange blank rune)"
       },
-      "notes": {
-        "en": "Zone: Clearfell Encampment"
+      "zone": {
+        "en": "Clearfell Encampment"
       },
       "rewards": [
         {
@@ -416,8 +420,8 @@
       "name": {
         "en": "Leitis (after The Executioner)"
       },
-      "notes": {
-        "en": "Zone: Clearfell Encampment"
+      "zone": {
+        "en": "Clearfell Encampment"
       },
       "rewards": [
         {
@@ -435,8 +439,8 @@
       "name": {
         "en": "The Gallows"
       },
-      "notes": {
-        "en": "Zone: The Manor Ramparts"
+      "zone": {
+        "en": "The Manor Ramparts"
       },
       "rewards": [
         {
@@ -454,8 +458,8 @@
       "name": {
         "en": "Candlemass, the Living Rite"
       },
-      "notes": {
-        "en": "Zone: Ogham Manor"
+      "zone": {
+        "en": "Ogham Manor"
       },
       "rewards": [
         {
@@ -466,7 +470,8 @@
         }
       ],
       "origin": "own",
-      "verified": true
+      "verified": true,
+      "permanent": true
     }
   ]
 }

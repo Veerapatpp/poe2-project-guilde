@@ -28,8 +28,12 @@ export type Waypoint = {
 export type Quest = {
     id: string;
     name: LocalizedText;
+    /** Where in the game the quest is done, e.g. the zone name */
+    zone?: LocalizedText;
     notes?: LocalizedText;
     rewards: Reward[];
+    /** true when the reward stays with the character for good (passive points, max life, resistance...) */
+    permanent?: boolean;
     /** must match a waypoint id in the same act */
     waypointId?: string;
     origin: Origin;

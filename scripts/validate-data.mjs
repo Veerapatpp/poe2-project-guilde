@@ -70,6 +70,8 @@ for (const file of readdirSync(ACTS_DIR).filter((name) => name.endsWith(".json")
     if (!isText(quest.name)) errors.push(where(`${path}.name.en is required`));
     checkOrigin(quest, path);
     if (quest.notes !== undefined && !isText(quest.notes)) errors.push(where(`${path}.notes.en is required when notes exist`));
+    if (quest.zone !== undefined && !isText(quest.zone)) errors.push(where(`${path}.zone.en is required when zone exists`));
+    if (quest.permanent !== undefined && typeof quest.permanent !== "boolean") errors.push(where(`${path}.permanent must be boolean`));
     if (quest.waypointId !== undefined && !waypointIds.has(quest.waypointId)) {
       errors.push(where(`${path}.waypointId "${quest.waypointId}" does not match any waypoint in this act`));
     }

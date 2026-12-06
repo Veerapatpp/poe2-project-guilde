@@ -21,13 +21,15 @@ export const Home = () => {
     const locale = useLocale();
 
     const progress = useCampaignStore((state) => state.progress);
+    const skipped = useCampaignStore((state) => state.skipped);
     const toggle = useCampaignStore((state) => state.toggle);
+    const toggleSkip = useCampaignStore((state) => state.toggleSkip);
     const characters = useResistanceStore((state) => state.characters);
     const selectedId = useResistanceStore((state) => state.selectedId);
     const target = useResistanceStore((state) => state.target);
     const builds = useBuildStore((state) => state.builds);
 
-    const next = getNextQuest(acts, progress);
+    const next = getNextQuest(acts, progress, skipped);
 
     const done = acts.reduce((sum, act) => sum + getActProgress(act, progress).done, 0);
     const questTotal = acts.reduce((sum, act) => sum + act.quests.length, 0);
@@ -62,7 +64,9 @@ export const Home = () => {
                     <>
                         <div className="space-y-1">
                             <p className="text-2xl leading-tight font-bold">{localize(next.quest.name, locale)}</p>
-                            {next.quest.notes && <p className="text-[#a9a6a1]">{localize(next.quest.notes, locale)}</p>}
+                            {(next.quest.zone ?? next.quest.notes) && (
+                                <p className="text-[#a9a6a1]">{localize((next.quest.zone ?? next.quest.notes)!, locale)}</p>
+                            )}
                         </div>
                         {next.quest.rewards.length > 0 && (
                             <ul className="flex flex-wrap gap-2">
@@ -82,6 +86,14 @@ export const Home = () => {
                             className="min-h-13 w-full rounded-xl bg-[#e3b05b] text-[17px] font-bold text-[#1a1407] active:bg-[#f0c47a]"
                         >
                             {t("common.markDone")}
+                        </button>
+                        <button
+                            type="button"
+                            onClick={() => toggleSkip(next.quest.id)}
+                            disabled={skipped[next.quest.id] === true}
+                            className="min-h-11 w-full rounded-xl bg-[#2a2a2f] text-[15px] font-semibold text-[#e8e6e3] disabled:opacity-40"
+                        >
+                            {t("campaign.skip")}
                         </button>
                     </>
                 )}

@@ -28,11 +28,17 @@ export const resetQuests = (progress: Progress, questIds: readonly string[]): Pr
     return next;
 };
 
-/** First quest not yet completed, walking acts and quests in data order. */
-export const getNextQuest = (acts: readonly Act[], progress: Progress): { act: Act; quest: Quest } | undefined => {
-    for (const act of acts) {
-        const quest = act.quests.find((item) => progress[item.id] !== true);
-        if (quest) return { act, quest };
-    }
-    return undefined;
+/** Quest ids the person chose to skip for now. They stay in the list but are not suggested as "next". */
+export type Skipped = Record<string, true>;
+
+/** First quest not yet completed, walking acts and quests in data order. Skipped quests only come back once nothing else is left. */
+export const getNextQuest = (
+    acts: readonly Act[],
+    progress: Progress,
+    skipped: Skipped = {},
+): { act: Act; quest: Quest } | undefined => {
+    const open = acts.flatMap((act) =>
+        act.quests.filter((quest) => progress[quest.id] !== true).map((quest) => ({ act, quest })),
+    );
+    return open.find((item) => skipped[item.quest.id] !== true) ?? open[0];
 };

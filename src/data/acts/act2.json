@@ -11,8 +11,8 @@
       "name": {
         "en": "Raided Camp"
       },
-      "notes": {
-        "en": "Zone: Vastiri Outskirts"
+      "zone": {
+        "en": "Vastiri Outskirts"
       },
       "rewards": [
         {
@@ -30,8 +30,8 @@
       "name": {
         "en": "Zarka"
       },
-      "notes": {
-        "en": "Zone: Vastiri Outskirts"
+      "zone": {
+        "en": "Vastiri Outskirts"
       },
       "rewards": [
         {
@@ -49,8 +49,8 @@
       "name": {
         "en": "Faridun War Chest"
       },
-      "notes": {
-        "en": "Zone: Mawdun Quarry"
+      "zone": {
+        "en": "Mawdun Quarry"
       },
       "rewards": [
         {
@@ -68,8 +68,8 @@
       "name": {
         "en": "Essence (Mawdun Mine)"
       },
-      "notes": {
-        "en": "Zone: Mawdun Mine"
+      "zone": {
+        "en": "Mawdun Mine"
       },
       "rewards": [
         {
@@ -87,8 +87,8 @@
       "name": {
         "en": "Rudja, the Dread Engineer"
       },
-      "notes": {
-        "en": "Zone: Mawdun Mine"
+      "zone": {
+        "en": "Mawdun Mine"
       },
       "rewards": [
         {
@@ -106,8 +106,8 @@
       "name": {
         "en": "Rare Chest"
       },
-      "notes": {
-        "en": "Zone: Traitor's Passage"
+      "zone": {
+        "en": "Traitor's Passage"
       },
       "rewards": [
         {
@@ -125,8 +125,8 @@
       "name": {
         "en": "Zarka (After Halani Gates)"
       },
-      "notes": {
-        "en": "Zone: The Ardura Caravan"
+      "zone": {
+        "en": "The Ardura Caravan"
       },
       "rewards": [
         {
@@ -144,8 +144,8 @@
       "name": {
         "en": "Effigy"
       },
-      "notes": {
-        "en": "Zone: Mastodon Badlands"
+      "zone": {
+        "en": "Mastodon Badlands"
       },
       "rewards": [
         {
@@ -163,8 +163,8 @@
       "name": {
         "en": "Abyss"
       },
-      "notes": {
-        "en": "Zone: Mastodon Badlands"
+      "zone": {
+        "en": "Mastodon Badlands"
       },
       "rewards": [
         {
@@ -182,8 +182,8 @@
       "name": {
         "en": "Zarka (After The Bone Pits)"
       },
-      "notes": {
-        "en": "Zone: The Ardura Caravan"
+      "zone": {
+        "en": "The Ardura Caravan"
       },
       "rewards": [
         {
@@ -201,8 +201,8 @@
       "name": {
         "en": "Kabala, Constrictor Queen"
       },
-      "notes": {
-        "en": "Zone: Keth"
+      "zone": {
+        "en": "Keth"
       },
       "rewards": [
         {
@@ -219,15 +219,16 @@
         }
       ],
       "origin": "own",
-      "verified": true
+      "verified": true,
+      "permanent": true
     },
     {
       "id": "act2-q-underground-chest",
       "name": {
         "en": "Underground Chest"
       },
-      "notes": {
-        "en": "Zone: Keth"
+      "zone": {
+        "en": "Keth"
       },
       "rewards": [
         {
@@ -245,8 +246,8 @@
       "name": {
         "en": "Rare Beetle"
       },
-      "notes": {
-        "en": "Zone: The Lost City"
+      "zone": {
+        "en": "The Lost City"
       },
       "rewards": [
         {
@@ -264,8 +265,8 @@
       "name": {
         "en": "Rare Sarcophagus"
       },
-      "notes": {
-        "en": "Zone: The Lost City"
+      "zone": {
+        "en": "The Lost City"
       },
       "rewards": [
         {
@@ -283,8 +284,8 @@
       "name": {
         "en": "Elemental Offering"
       },
-      "notes": {
-        "en": "Zone: Buried Shrines"
+      "zone": {
+        "en": "Buried Shrines"
       },
       "rewards": [
         {
@@ -302,8 +303,8 @@
       "name": {
         "en": "Suspicious Sarcophagus"
       },
-      "notes": {
-        "en": "Zone: Buried Shrines"
+      "zone": {
+        "en": "Buried Shrines"
       },
       "rewards": [
         {
@@ -321,8 +322,8 @@
       "name": {
         "en": "Zarka (After Buried Shrines)"
       },
-      "notes": {
-        "en": "Zone: The Ardura Caravan"
+      "zone": {
+        "en": "The Ardura Caravan"
       },
       "rewards": [
         {
@@ -340,8 +341,8 @@
       "name": {
         "en": "Essence (Valley of the Titans)"
       },
-      "notes": {
-        "en": "Zone: Valley of the Titans"
+      "zone": {
+        "en": "Valley of the Titans"
       },
       "rewards": [
         {
@@ -359,8 +360,8 @@
       "name": {
         "en": "Relic Pedestal"
       },
-      "notes": {
-        "en": "Zone: Valley of the Titans"
+      "zone": {
+        "en": "Valley of the Titans"
       },
       "rewards": [
         {
@@ -371,15 +372,16 @@
         }
       ],
       "origin": "own",
-      "verified": true
+      "verified": true,
+      "permanent": true
     },
     {
       "id": "act2-q-big-sword-thing",
       "name": {
         "en": "Big Sword Thing"
       },
-      "notes": {
-        "en": "Zone: The Titan Grotto"
+      "zone": {
+        "en": "The Titan Grotto"
       },
       "rewards": [
         {
@@ -397,8 +399,8 @@
       "name": {
         "en": "Zarka (After The Titan Grotto)"
       },
-      "notes": {
-        "en": "Zone: The Ardura Caravan"
+      "zone": {
+        "en": "The Ardura Caravan"
       },
       "rewards": [
         {
@@ -416,8 +418,8 @@
       "name": {
         "en": "The Final Letter"
       },
-      "notes": {
-        "en": "Zone: Deshar"
+      "zone": {
+        "en": "Deshar"
       },
       "rewards": [
         {
@@ -428,15 +430,16 @@
         }
       ],
       "origin": "own",
-      "verified": true
+      "verified": true,
+      "permanent": true
     },
     {
       "id": "act2-q-the-unremembered-corpse",
       "name": {
         "en": "The Unremembered (Corpse)"
       },
-      "notes": {
-        "en": "Zone: Deshar"
+      "zone": {
+        "en": "Deshar"
       },
       "rewards": [
         {
@@ -454,8 +457,8 @@
       "name": {
         "en": "Rare Urn"
       },
-      "notes": {
-        "en": "Zone: The Path of Mourning"
+      "zone": {
+        "en": "The Path of Mourning"
       },
       "rewards": [
         {
@@ -473,8 +476,8 @@
       "name": {
         "en": "Sisters of Garukhan"
       },
-      "notes": {
-        "en": "Zone: Spires of Deshar"
+      "zone": {
+        "en": "Spires of Deshar"
       },
       "rewards": [
         {
@@ -485,7 +488,8 @@
         }
       ],
       "origin": "own",
-      "verified": true
+      "verified": true,
+      "permanent": true
     }
   ]
 }
