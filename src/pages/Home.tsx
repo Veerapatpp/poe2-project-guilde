@@ -5,14 +5,10 @@ import resistanceJson from "../data/resistance.json";
 import { localize } from "../lib/localize";
 import { getActProgress } from "../lib/progress";
 import { getStageSummary } from "../lib/resistance";
-import { getBestRun } from "../lib/runs";
-import { formatTime, getElapsed } from "../lib/timer";
-import { useNow } from "../lib/useNow";
 import { useLocale, useT } from "../lib/useT";
 import { useBuildStore } from "../stores/useBuildStore";
 import { useCampaignStore } from "../stores/useCampaignStore";
 import { useResistanceStore } from "../stores/useResistanceStore";
-import { useTimerStore } from "../stores/useTimerStore";
 import { ELEMENTS, type ResistanceConfig } from "../types/ResistanceTypes";
 
 const resistance = resistanceJson as ResistanceConfig;
@@ -26,19 +22,10 @@ export const Home = () => {
     const locale = useLocale();
 
     const progress = useCampaignStore((state) => state.progress);
-    const status = useTimerStore((state) => state.status);
-    const startedAt = useTimerStore((state) => state.startedAt);
-    const elapsedMs = useTimerStore((state) => state.elapsedMs);
-    const splits = useTimerStore((state) => state.splits);
-    const runs = useTimerStore((state) => state.runs);
     const characters = useResistanceStore((state) => state.characters);
     const selectedId = useResistanceStore((state) => state.selectedId);
     const target = useResistanceStore((state) => state.target);
     const builds = useBuildStore((state) => state.builds);
-
-    const now = useNow(status === "running");
-    const total = getElapsed({ status, startedAt, elapsedMs, splits }, now);
-    const best = getBestRun(runs);
 
     const done = acts.reduce((sum, act) => sum + getActProgress(act, progress).done, 0);
     const questTotal = acts.reduce((sum, act) => sum + act.quests.length, 0);
@@ -90,20 +77,6 @@ export const Home = () => {
                     })}
                 </ul>
                 <Link to={`/${locale}/campaign`} className={linkClass}>
-                    {t("home.open")}
-                </Link>
-            </section>
-
-            <section className={cardClass} aria-labelledby="home-timer">
-                <h2 id="home-timer" className="font-semibold">
-                    {t("timer.title")}
-                </h2>
-                <p className="font-mono text-2xl tabular-nums">{formatTime(total)}</p>
-                <p className="text-sm text-zinc-400">
-                    {t(`home.timer.${status}`)}
-                    {best !== undefined && ` · ${t("home.bestRun", { time: formatTime(best.totalMs) })}`}
-                </p>
-                <Link to={`/${locale}/tools`} className={linkClass}>
                     {t("home.open")}
                 </Link>
             </section>

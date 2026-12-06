@@ -31,5 +31,5 @@ if (errors.length > 0) {
   for (const message of errors) console.error(`  - ${message}`);
   process.exit(1);
 }
-const unused = [...messages.en].filter((key) => !used.has(key) && !/^(res\.(fire|cold|lightning|chaos)|home\.timer\.)/.test(key));
+const unused = [...messages.en].filter((key) => !used.has(key) && !/^(res\.(fire|cold|lightning|chaos))/.test(key));
 console.log(`i18n OK: ${messages.en.size} keys x 3 languages.${unused.length ? ` Unused: ${unused.join(", ")}` : ""}`);

@@ -1,6 +1,6 @@
 # PoE2 Companion
 
-Unofficial, mobile-first companion web app for Path of Exile 2: campaign checklist, timer, resistance tracker and build notes.
+Unofficial, mobile-first companion web app for Path of Exile 2: campaign checklist, resistance tracker and build notes.
 Not affiliated with or endorsed by Grinding Gear Games. Read-only: it never touches the game client.
 
 ## Stack
@@ -44,9 +44,8 @@ See the Notion plan "PoE2 Companion — Daily Keystone" (Day 1 to launch day, 11
 
 Known risk for Day 6 (PWA): `vite-plugin-pwa` listed Vite 7 as its highest supported peer when Vite 8 came out. Check that its latest release supports Vite 8 before adding it.
 
-## Features (Day 3–7)
+## Features (Day 4–7)
 
-- **Timer**: run history, best run, split delta vs best, Space key to split
 - **Resistance tracker** (`/:lang/tools`): per character, campaign penalty per stage. The penalty numbers in `src/data/resistance.json` are unverified community estimates (`verified: false`).
 - **i18n** (en / th / ja): language lives in the URL (`/en/...`). Messages in `src/i18n/`; `npm run check:i18n` checks that all three files have the same keys.
 - **PWA / offline**: `public/sw.js` (hand-written), `public/manifest.webmanifest`. Offline behavior has not been tested in a real browser yet.
