@@ -1,5 +1,4 @@
 import { Link } from "react-router";
-import { ProgressBar } from "../components/ProgressBar";
 import { acts } from "../data";
 import resistanceJson from "../data/resistance.json";
 import { localize } from "../lib/localize";
@@ -13,8 +12,8 @@ import { ELEMENTS, type ResistanceConfig } from "../types/ResistanceTypes";
 
 const resistance = resistanceJson as ResistanceConfig;
 
-const cardClass = "space-y-2 rounded-lg border border-zinc-800 p-3";
-const linkClass = "inline-flex min-h-11 items-center text-sm text-amber-400 hover:underline";
+const cardClass = "space-y-2.5 rounded-2xl border border-[#34343a] bg-[#212125] px-4 py-3.5";
+const linkClass = "inline-flex min-h-11 items-center text-sm font-semibold text-[#e3b05b] hover:underline";
 
 /** One screen that shows the state of every feature, so a single screenshot of it is enough to see them all. */
 export const Home = () => {
@@ -49,13 +48,13 @@ export const Home = () => {
 
     return (
         <div className="space-y-4">
-            <section className="space-y-3 rounded-2xl border border-zinc-700 bg-zinc-900 p-4" aria-labelledby="home-next">
+            <section className="space-y-3 rounded-2xl border border-[#34343a] bg-[#212125] p-4" aria-labelledby="home-next">
                 <div className="flex items-baseline justify-between gap-2">
-                    <h2 id="home-next" className="text-xs font-semibold tracking-widest text-amber-400 uppercase">
+                    <h2 id="home-next" className="text-xs font-semibold tracking-widest text-[#e3b05b] uppercase">
                         {t("home.nextUp")}
                         {next && ` · ${localize(next.act.name, locale)}`}
                     </h2>
-                    <span className="text-xs text-zinc-400">{t("home.questsDone", { done, total: questTotal })}</span>
+                    <span className="text-xs text-[#a9a6a1]">{t("home.questsDone", { done, total: questTotal })}</span>
                 </div>
                 {next === undefined ? (
                     <p className="text-lg font-semibold">{t("home.allDone")}</p>
@@ -63,14 +62,14 @@ export const Home = () => {
                     <>
                         <div className="space-y-1">
                             <p className="text-2xl leading-tight font-bold">{localize(next.quest.name, locale)}</p>
-                            {next.quest.notes && <p className="text-zinc-400">{localize(next.quest.notes, locale)}</p>}
+                            {next.quest.notes && <p className="text-[#a9a6a1]">{localize(next.quest.notes, locale)}</p>}
                         </div>
                         {next.quest.rewards.length > 0 && (
                             <ul className="flex flex-wrap gap-2">
                                 {next.quest.rewards.map((reward, index) => (
                                     <li
                                         key={index}
-                                        className={`rounded-md px-2.5 py-1.5 text-sm ${reward.kind === "passive-point" ? "bg-amber-950 font-semibold text-amber-300" : "bg-zinc-800 text-zinc-200"}`}
+                                        className={`rounded-md px-2.5 py-1.5 text-sm ${reward.kind === "passive-point" ? "bg-[#3a2f17] font-semibold text-[#f0c47a]" : "bg-[#2a2a2f] text-[#e8e6e3]"}`}
                                     >
                                         {localize(reward.description, locale)}
                                     </li>
@@ -80,7 +79,7 @@ export const Home = () => {
                         <button
                             type="button"
                             onClick={() => toggle(next.quest.id)}
-                            className="min-h-13 w-full rounded-xl bg-amber-400 text-lg font-bold text-zinc-950 active:bg-amber-300"
+                            className="min-h-13 w-full rounded-xl bg-[#e3b05b] text-[17px] font-bold text-[#1a1407] active:bg-[#f0c47a]"
                         >
                             {t("common.markDone")}
                         </button>
@@ -92,23 +91,27 @@ export const Home = () => {
                 <h2 id="home-campaign" className="font-semibold">
                     {t("nav.campaign")}
                 </h2>
-                <ProgressBar
-                    progress={{
-                        done,
-                        total: questTotal,
-                        percent: questTotal === 0 ? 0 : Math.round((done / questTotal) * 100),
-                    }}
-                    label={t("home.overall")}
-                />
-                <ul className="grid grid-cols-2 gap-x-4 gap-y-1 text-xs text-zinc-400">
+                <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5">
                     {acts.map((act) => {
                         const stats = getActProgress(act, progress);
                         return (
-                            <li key={act.id} className="flex justify-between">
-                                <span>{localize(act.name, locale)}</span>
-                                <span>
-                                    {stats.done}/{stats.total}
-                                </span>
+                            <li key={act.id} className="space-y-1">
+                                <div className="flex justify-between text-[13px]">
+                                    <span>{localize(act.name, locale)}</span>
+                                    <span className="text-[#a9a6a1]">
+                                        {stats.done}/{stats.total}
+                                    </span>
+                                </div>
+                                <div
+                                    role="progressbar"
+                                    aria-label={localize(act.name, locale)}
+                                    aria-valuemin={0}
+                                    aria-valuemax={100}
+                                    aria-valuenow={stats.percent}
+                                    className="h-2 overflow-hidden rounded bg-[#34343a]"
+                                >
+                                    <div className="h-full rounded bg-[#e3b05b]" style={{ width: `${stats.percent}%` }} />
+                                </div>
                             </li>
                         );
                     })}
@@ -125,14 +128,26 @@ export const Home = () => {
                 {character === undefined || worst === undefined ? (
                     <p className="text-sm text-zinc-500">{t("res.noCharacters")}</p>
                 ) : (
-                    <p className="text-sm text-zinc-300">
-                        {t("home.resWorst", {
-                            name: character.name,
-                            element: t(`res.${worst.element}`),
-                            stage: localize(worst.stage.label, locale),
-                            delta: worst.delta > 0 ? `+${worst.delta}` : worst.delta,
-                        })}
-                    </p>
+                    <>
+                        <p className="text-xs text-[#a9a6a1]">
+                            {character.name} · {localize(worst.stage.label, locale)} · {t("res.target", { cap: target })}
+                        </p>
+                        <ul className="grid grid-cols-4 gap-2">
+                            {ELEMENTS.map((element) => {
+                                const summary = getStageSummary(character, worst.stage, target)[element];
+                                const short = summary.status === "short";
+                                return (
+                                    <li key={element} className="rounded-lg bg-[#2a2a2f] px-1.5 py-2 text-center">
+                                        <div className="text-xs text-[#a9a6a1]">{t(`res.${element}`)}</div>
+                                        <div className="text-xl font-bold">{summary.effective}</div>
+                                        <div className={`text-xs font-semibold ${short ? "text-[#d9877f]" : "text-[#8dbf9b]"}`}>
+                                            {short ? `−${Math.abs(summary.delta)}` : `✓ ${summary.delta > 0 ? `+${summary.delta}` : "OK"}`}
+                                        </div>
+                                    </li>
+                                );
+                            })}
+                        </ul>
+                    </>
                 )}
                 <Link to={`/${locale}/tools`} className={linkClass}>
                     {t("home.open")}
