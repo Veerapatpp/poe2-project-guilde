@@ -7,88 +7,6 @@
   "waypoints": [],
   "quests": [
     {
-      "id": "act2-q-kabala-constrictor-queen",
-      "name": {
-        "en": "Kabala, Constrictor Queen"
-      },
-      "notes": {
-        "en": "Zone: Keth"
-      },
-      "rewards": [
-        {
-          "kind": "passive-point",
-          "description": {
-            "en": "2 Passive Skill Points"
-          }
-        },
-        {
-          "kind": "gem",
-          "description": {
-            "en": "Level 6/7 Skill Gem *"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
-      "id": "act2-q-relic-pedestal",
-      "name": {
-        "en": "Relic Pedestal"
-      },
-      "notes": {
-        "en": "Zone: Valley of the Titans"
-      },
-      "rewards": [
-        {
-          "kind": "other",
-          "description": {
-            "en": "+1 Charm"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
-      "id": "act2-q-the-final-letter",
-      "name": {
-        "en": "The Final Letter"
-      },
-      "notes": {
-        "en": "Zone: Deshar"
-      },
-      "rewards": [
-        {
-          "kind": "passive-point",
-          "description": {
-            "en": "2 Passive Skill Points"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
-      "id": "act2-q-sisters-of-garukhan",
-      "name": {
-        "en": "Sisters of Garukhan"
-      },
-      "notes": {
-        "en": "Zone: Spires of Deshar"
-      },
-      "rewards": [
-        {
-          "kind": "resistance",
-          "description": {
-            "en": "+10% Lightning Resistance"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
       "id": "act2-q-raided-camp",
       "name": {
         "en": "Raided Camp"
@@ -279,6 +197,31 @@
       "verified": true
     },
     {
+      "id": "act2-q-kabala-constrictor-queen",
+      "name": {
+        "en": "Kabala, Constrictor Queen"
+      },
+      "notes": {
+        "en": "Zone: Keth"
+      },
+      "rewards": [
+        {
+          "kind": "passive-point",
+          "description": {
+            "en": "2 Passive Skill Points"
+          }
+        },
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 6/7 Skill Gem *"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
       "id": "act2-q-underground-chest",
       "name": {
         "en": "Underground Chest"
@@ -412,6 +355,25 @@
       "verified": true
     },
     {
+      "id": "act2-q-relic-pedestal",
+      "name": {
+        "en": "Relic Pedestal"
+      },
+      "notes": {
+        "en": "Zone: Valley of the Titans"
+      },
+      "rewards": [
+        {
+          "kind": "other",
+          "description": {
+            "en": "+1 Charm"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
       "id": "act2-q-big-sword-thing",
       "name": {
         "en": "Big Sword Thing"
@@ -450,6 +412,25 @@
       "verified": true
     },
     {
+      "id": "act2-q-the-final-letter",
+      "name": {
+        "en": "The Final Letter"
+      },
+      "notes": {
+        "en": "Zone: Deshar"
+      },
+      "rewards": [
+        {
+          "kind": "passive-point",
+          "description": {
+            "en": "2 Passive Skill Points"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
       "id": "act2-q-the-unremembered-corpse",
       "name": {
         "en": "The Unremembered (Corpse)"
@@ -481,6 +462,25 @@
           "kind": "gem",
           "description": {
             "en": "Uncut Support Gem (T2)"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-sisters-of-garukhan",
+      "name": {
+        "en": "Sisters of Garukhan"
+      },
+      "notes": {
+        "en": "Zone: Spires of Deshar"
+      },
+      "rewards": [
+        {
+          "kind": "resistance",
+          "description": {
+            "en": "+10% Lightning Resistance"
           }
         }
       ],

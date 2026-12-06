@@ -7,126 +7,6 @@
   "waypoints": [],
   "quests": [
     {
-      "id": "act1-q-beira-of-the-rotten-pack",
-      "name": {
-        "en": "Beira of the Rotten Pack"
-      },
-      "notes": {
-        "en": "Zone: Clearfell"
-      },
-      "rewards": [
-        {
-          "kind": "resistance",
-          "description": {
-            "en": "+10% Cold Resistance"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
-      "id": "act1-q-the-crowbell",
-      "name": {
-        "en": "The Crowbell"
-      },
-      "notes": {
-        "en": "Zone: Hunting Grounds"
-      },
-      "rewards": [
-        {
-          "kind": "passive-point",
-          "description": {
-            "en": "2 Passive Skill Points"
-          }
-        },
-        {
-          "kind": "gem",
-          "description": {
-            "en": "Level 3 Skill Gem"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
-      "id": "act1-q-the-king-in-the-mists",
-      "name": {
-        "en": "The King in the Mists"
-      },
-      "notes": {
-        "en": "Zone: Freythorn"
-      },
-      "rewards": [
-        {
-          "kind": "other",
-          "description": {
-            "en": "+30 Spirit"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
-      "id": "act1-q-return-una-s-lute-to-una",
-      "name": {
-        "en": "Return Una's Lute to Una"
-      },
-      "notes": {
-        "en": "Zone: Ogham Farmlands"
-      },
-      "rewards": [
-        {
-          "kind": "passive-point",
-          "description": {
-            "en": "2 Passive Skill Points"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
-      "id": "act1-q-return-renly-s-tools",
-      "name": {
-        "en": "Return Renly's Tools"
-      },
-      "notes": {
-        "en": "Zone: Ogham Village"
-      },
-      "rewards": [
-        {
-          "kind": "other",
-          "description": {
-            "en": "Salvage Bench"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
-      "id": "act1-q-candlemass-the-living-rite",
-      "name": {
-        "en": "Candlemass, the Living Rite"
-      },
-      "notes": {
-        "en": "Zone: Ogham Manor"
-      },
-      "rewards": [
-        {
-          "kind": "other",
-          "description": {
-            "en": "+20 Maximum Life"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": true
-    },
-    {
       "id": "act1-q-renly-after-killing-the-miller",
       "name": {
         "en": "Renly (after killing The Miller)"
@@ -139,6 +19,25 @@
           "kind": "gem",
           "description": {
             "en": "Level 1 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-beira-of-the-rotten-pack",
+      "name": {
+        "en": "Beira of the Rotten Pack"
+      },
+      "notes": {
+        "en": "Zone: Clearfell"
+      },
+      "rewards": [
+        {
+          "kind": "resistance",
+          "description": {
+            "en": "+10% Cold Resistance"
           }
         }
       ],
@@ -355,6 +254,31 @@
       "verified": true
     },
     {
+      "id": "act1-q-the-crowbell",
+      "name": {
+        "en": "The Crowbell"
+      },
+      "notes": {
+        "en": "Zone: Hunting Grounds"
+      },
+      "rewards": [
+        {
+          "kind": "passive-point",
+          "description": {
+            "en": "2 Passive Skill Points"
+          }
+        },
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 3 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
       "id": "act1-q-dryadic-ritual",
       "name": {
         "en": "Dryadic Ritual"
@@ -374,6 +298,44 @@
       "verified": true
     },
     {
+      "id": "act1-q-the-king-in-the-mists",
+      "name": {
+        "en": "The King in the Mists"
+      },
+      "notes": {
+        "en": "Zone: Freythorn"
+      },
+      "rewards": [
+        {
+          "kind": "other",
+          "description": {
+            "en": "+30 Spirit"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-return-una-s-lute-to-una",
+      "name": {
+        "en": "Return Una's Lute to Una"
+      },
+      "notes": {
+        "en": "Zone: Ogham Farmlands"
+      },
+      "rewards": [
+        {
+          "kind": "passive-point",
+          "description": {
+            "en": "2 Passive Skill Points"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
       "id": "act1-q-crop-circle",
       "name": {
         "en": "Crop Circle"
@@ -386,6 +348,25 @@
           "kind": "gem",
           "description": {
             "en": "Level 4 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-return-renly-s-tools",
+      "name": {
+        "en": "Return Renly's Tools"
+      },
+      "notes": {
+        "en": "Zone: Ogham Village"
+      },
+      "rewards": [
+        {
+          "kind": "other",
+          "description": {
+            "en": "Salvage Bench"
           }
         }
       ],
@@ -462,6 +443,25 @@
           "kind": "gem",
           "description": {
             "en": "Uncut Support Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-candlemass-the-living-rite",
+      "name": {
+        "en": "Candlemass, the Living Rite"
+      },
+      "notes": {
+        "en": "Zone: Ogham Manor"
+      },
+      "rewards": [
+        {
+          "kind": "other",
+          "description": {
+            "en": "+20 Maximum Life"
           }
         }
       ],
