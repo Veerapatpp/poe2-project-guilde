@@ -1,4 +1,4 @@
-import type { Act } from "../types/PoeTypes";
+import type { Act, Quest } from "../types/PoeTypes";
 
 /** Completed quest ids. Missing key = not completed. */
 export type Progress = Record<string, true>;
@@ -26,4 +26,13 @@ export const resetQuests = (progress: Progress, questIds: readonly string[]): Pr
     const next = { ...progress };
     for (const id of questIds) delete next[id];
     return next;
+};
+
+/** First quest not yet completed, walking acts and quests in data order. */
+export const getNextQuest = (acts: readonly Act[], progress: Progress): { act: Act; quest: Quest } | undefined => {
+    for (const act of acts) {
+        const quest = act.quests.find((item) => progress[item.id] !== true);
+        if (quest) return { act, quest };
+    }
+    return undefined;
 };

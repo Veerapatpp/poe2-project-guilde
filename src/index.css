@@ -4,6 +4,9 @@
   color-scheme: dark;
 }
 
+/* Not pure black and not pure white: softer on the eyes, still above 4.5:1 contrast. */
 body {
-  @apply bg-zinc-950 text-zinc-100 antialiased;
+  @apply antialiased;
+  background-color: #17171a;
+  color: #e8e6e3;
 }
