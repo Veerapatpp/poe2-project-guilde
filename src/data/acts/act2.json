@@ -4,337 +4,17 @@
   "name": {
     "en": "Act 2"
   },
-  "waypoints": [
-    {
-      "id": "act2-wp-vastiri-outskirts",
-      "name": {
-        "en": "Vastiri Outskirts"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-the-ardura-caravan",
-      "name": {
-        "en": "The Ardura Caravan"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-mawdun-quarry",
-      "name": {
-        "en": "Mawdun Quarry"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-mawdun-mine",
-      "name": {
-        "en": "Mawdun Mine"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-traitor-s-passage",
-      "name": {
-        "en": "Traitor's Passage"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-mastodon-badlands",
-      "name": {
-        "en": "Mastodon Badlands"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-keth",
-      "name": {
-        "en": "Keth"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-valley-of-the-titans",
-      "name": {
-        "en": "Valley of the Titans"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-the-bone-pits",
-      "name": {
-        "en": "The Bone Pits"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-the-lost-city",
-      "name": {
-        "en": "The Lost City"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-buried-shrines",
-      "name": {
-        "en": "Buried Shrines"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-the-titan-grotto",
-      "name": {
-        "en": "The Titan Grotto"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-deshar",
-      "name": {
-        "en": "Deshar"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-path-of-mourning",
-      "name": {
-        "en": "Path of Mourning"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-the-spires-of-deshar",
-      "name": {
-        "en": "The Spires of Deshar"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-wp-the-dreadnought",
-      "name": {
-        "en": "The Dreadnought"
-      },
-      "origin": "own",
-      "verified": false
-    }
-  ],
+  "waypoints": [],
   "quests": [
     {
-      "id": "act2-q-earning-passage",
+      "id": "act2-q-kabala-constrictor-queen",
       "name": {
-        "en": "Earning Passage"
-      },
-      "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "Convention Treasure"
-          }
-        },
-        {
-          "kind": "other",
-          "description": {
-            "en": "200 Gold"
-          }
-        },
-        {
-          "kind": "gem",
-          "description": {
-            "en": "Skill gem (name not given by source)"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-q-the-trail-of-corruption",
-      "name": {
-        "en": "The Trail of Corruption"
+        "en": "Kabala, Constrictor Queen"
       },
       "notes": {
-        "en": "Begins in Act 1 and continues here."
+        "en": "Zone: Keth"
       },
       "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "Convention Treasure"
-          }
-        },
-        {
-          "kind": "item",
-          "description": {
-            "en": "Venom Draught of the Veil"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-q-the-city-of-seven-waters",
-      "name": {
-        "en": "The City of Seven Waters"
-      },
-      "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "Convention Treasure"
-          }
-        },
-        {
-          "kind": "other",
-          "description": {
-            "en": "400 Gold"
-          }
-        },
-        {
-          "kind": "gem",
-          "description": {
-            "en": "Support gem (name not given by source)"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-q-a-theft-of-ivory",
-      "name": {
-        "en": "A Theft of Ivory"
-      },
-      "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "Convention Treasure"
-          }
-        },
-        {
-          "kind": "other",
-          "description": {
-            "en": "400 Gold"
-          }
-        },
-        {
-          "kind": "gem",
-          "description": {
-            "en": "Support gem (name not given by source)"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-q-a-crown-of-stone",
-      "name": {
-        "en": "A Crown of Stone"
-      },
-      "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "Convention Treasure"
-          }
-        },
-        {
-          "kind": "other",
-          "description": {
-            "en": "400 Gold"
-          }
-        },
-        {
-          "kind": "gem",
-          "description": {
-            "en": "Support gem (name not given by source)"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-q-the-forgotten-prisoner",
-      "name": {
-        "en": "The Forgotten Prisoner"
-      },
-      "notes": {
-        "en": "No reward listed by source."
-      },
-      "rewards": [],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-q-back-in-the-bottle",
-      "name": {
-        "en": "Back in the Bottle"
-      },
-      "notes": {
-        "en": "No reward listed by source."
-      },
-      "rewards": [],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-q-ancient-beacons",
-      "name": {
-        "en": "Ancient Beacons"
-      },
-      "notes": {
-        "en": "No reward listed by source."
-      },
-      "rewards": [],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-q-the-runeseeker",
-      "name": {
-        "en": "The Runeseeker"
-      },
-      "notes": {
-        "en": "No reward listed by source."
-      },
-      "rewards": [],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act2-q-traditions-toll",
-      "name": {
-        "en": "Traditions Toll"
-      },
-      "notes": {
-        "en": "Optional quest. Source reward text was translated."
-      },
-      "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "The Flame Core"
-          }
-        },
         {
           "kind": "passive-point",
           "description": {
@@ -342,99 +22,470 @@
           }
         },
         {
-          "kind": "other",
+          "kind": "gem",
           "description": {
-            "en": "2 Passive Skill Refund Points"
+            "en": "Level 6/7 Skill Gem *"
           }
         }
       ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act2-q-ancient-vows",
+      "id": "act2-q-relic-pedestal",
       "name": {
-        "en": "Ancient Vows"
+        "en": "Relic Pedestal"
       },
       "notes": {
-        "en": "Optional quest. No reward listed by source."
+        "en": "Zone: Valley of the Titans"
       },
-      "rewards": [],
+      "rewards": [
+        {
+          "kind": "other",
+          "description": {
+            "en": "+1 Charm"
+          }
+        }
+      ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act2-q-the-well-of-souls",
+      "id": "act2-q-the-final-letter",
       "name": {
-        "en": "The Well of Souls"
+        "en": "The Final Letter"
       },
       "notes": {
-        "en": "Optional quest. No reward listed by source."
+        "en": "Zone: Deshar"
       },
-      "rewards": [],
+      "rewards": [
+        {
+          "kind": "passive-point",
+          "description": {
+            "en": "2 Passive Skill Points"
+          }
+        }
+      ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act2-q-desert-omens",
+      "id": "act2-q-sisters-of-garukhan",
       "name": {
-        "en": "Desert Omens"
+        "en": "Sisters of Garukhan"
       },
       "notes": {
-        "en": "Optional quest. Ritual counter. No reward listed by source."
+        "en": "Zone: Spires of Deshar"
       },
-      "rewards": [],
+      "rewards": [
+        {
+          "kind": "resistance",
+          "description": {
+            "en": "+10% Lightning Resistance"
+          }
+        }
+      ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act2-q-ash-and-bone",
+      "id": "act2-q-raided-camp",
       "name": {
-        "en": "Ash and Bone"
+        "en": "Raided Camp"
       },
       "notes": {
-        "en": "Optional quest. Ritual counter. No reward listed by source."
+        "en": "Zone: Vastiri Outskirts"
       },
-      "rewards": [],
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem (T2)"
+          }
+        }
+      ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act2-q-ascent-to-power",
+      "id": "act2-q-zarka",
       "name": {
-        "en": "Ascent to Power"
+        "en": "Zarka"
       },
       "notes": {
-        "en": "Source marks this as Important."
+        "en": "Zone: Vastiri Outskirts"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 5 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-faridun-war-chest",
+      "name": {
+        "en": "Faridun War Chest"
+      },
+      "notes": {
+        "en": "Zone: Mawdun Quarry"
       },
       "rewards": [
         {
           "kind": "item",
           "description": {
-            "en": "Test of Strength Barya"
-          }
-        },
-        {
-          "kind": "item",
-          "description": {
-            "en": "Messer"
+            "en": "Artificer's Orb"
           }
         }
       ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act2-q-the-trial-of-time",
+      "id": "act2-q-essence-mawdun-mine",
       "name": {
-        "en": "The Trial of Time"
+        "en": "Essence (Mawdun Mine)"
       },
       "notes": {
-        "en": "Source marks this as MasterMission. No reward listed by source."
+        "en": "Zone: Mawdun Mine"
       },
-      "rewards": [],
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Lesser Essence of Insulation"
+          }
+        }
+      ],
       "origin": "own",
-      "verified": false
+      "verified": true
+    },
+    {
+      "id": "act2-q-rudja-the-dread-engineer",
+      "name": {
+        "en": "Rudja, the Dread Engineer"
+      },
+      "notes": {
+        "en": "Zone: Mawdun Mine"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 6 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-rare-chest",
+      "name": {
+        "en": "Rare Chest"
+      },
+      "notes": {
+        "en": "Zone: Traitor's Passage"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 6 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-zarka-after-halani-gates",
+      "name": {
+        "en": "Zarka (After Halani Gates)"
+      },
+      "notes": {
+        "en": "Zone: The Ardura Caravan"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 7 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-effigy",
+      "name": {
+        "en": "Effigy"
+      },
+      "notes": {
+        "en": "Zone: Mastodon Badlands"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem (T2)"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-abyss",
+      "name": {
+        "en": "Abyss"
+      },
+      "notes": {
+        "en": "Zone: Mastodon Badlands"
+      },
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Gnawed Jawbone"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-zarka-after-the-bone-pits",
+      "name": {
+        "en": "Zarka (After The Bone Pits)"
+      },
+      "notes": {
+        "en": "Zone: The Ardura Caravan"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem (T2)"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-underground-chest",
+      "name": {
+        "en": "Underground Chest"
+      },
+      "notes": {
+        "en": "Zone: Keth"
+      },
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Magic Amulet"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-rare-beetle",
+      "name": {
+        "en": "Rare Beetle"
+      },
+      "notes": {
+        "en": "Zone: The Lost City"
+      },
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Magic Jewel"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-rare-sarcophagus",
+      "name": {
+        "en": "Rare Sarcophagus"
+      },
+      "notes": {
+        "en": "Zone: The Lost City"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 6/7 Spirit Gem *"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-elemental-offering",
+      "name": {
+        "en": "Elemental Offering"
+      },
+      "notes": {
+        "en": "Zone: Buried Shrines"
+      },
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Topaz/Ruby/Sapphire Ring"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-suspicious-sarcophagus",
+      "name": {
+        "en": "Suspicious Sarcophagus"
+      },
+      "notes": {
+        "en": "Zone: Buried Shrines"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem (T2)"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-zarka-after-buried-shrines",
+      "name": {
+        "en": "Zarka (After Buried Shrines)"
+      },
+      "notes": {
+        "en": "Zone: The Ardura Caravan"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem (T2)"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-essence-valley-of-the-titans",
+      "name": {
+        "en": "Essence (Valley of the Titans)"
+      },
+      "notes": {
+        "en": "Zone: Valley of the Titans"
+      },
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Lesser Essence of Enhancement"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-big-sword-thing",
+      "name": {
+        "en": "Big Sword Thing"
+      },
+      "notes": {
+        "en": "Zone: The Titan Grotto"
+      },
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Lesser Iron Rune"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-zarka-after-the-titan-grotto",
+      "name": {
+        "en": "Zarka (After The Titan Grotto)"
+      },
+      "notes": {
+        "en": "Zone: The Ardura Caravan"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem (T2)"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-the-unremembered-corpse",
+      "name": {
+        "en": "The Unremembered (Corpse)"
+      },
+      "notes": {
+        "en": "Zone: Deshar"
+      },
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Artificer's Orb"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act2-q-rare-urn",
+      "name": {
+        "en": "Rare Urn"
+      },
+      "notes": {
+        "en": "Zone: The Path of Mourning"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem (T2)"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
     }
   ]
 }

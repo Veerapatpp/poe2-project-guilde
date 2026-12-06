@@ -4,221 +4,36 @@
   "name": {
     "en": "Act 1"
   },
-  "waypoints": [
-    {
-      "id": "act1-wp-clearfell-encampment",
-      "name": {
-        "en": "Clearfell Encampment"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-clearfell",
-      "name": {
-        "en": "Clearfell"
-      },
-      "description":{
-        
-
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-the-grelwood",
-      "name": {
-        "en": "The Grelwood"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-the-red-vale",
-      "name": {
-        "en": "The Red Vale"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-the-grim-tangle",
-      "name": {
-        "en": "The Grim Tangle"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-cemetery-of-the-eternals",
-      "name": {
-        "en": "Cemetery of the Eternals"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-tomb-of-the-consort",
-      "name": {
-        "en": "Tomb of the Consort"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-mausoleum-of-the-praetor",
-      "name": {
-        "en": "Mausoleum of the Praetor"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-hunting-grounds",
-      "name": {
-        "en": "Hunting Grounds"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-freythorn",
-      "name": {
-        "en": "Freythorn"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-ogham-farmlands",
-      "name": {
-        "en": "Ogham Farmlands"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-ogham-village",
-      "name": {
-        "en": "Ogham Village"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-the-manor-ramparts",
-      "name": {
-        "en": "The Manor Ramparts"
-      },
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-wp-ogham-manor",
-      "name": {
-        "en": "Ogham Manor"
-      },
-      "origin": "own",
-      "verified": false
-    }
-  ],
+  "waypoints": [],
   "quests": [
     {
-      "id": "act1-q-reaching-clearfell",
+      "id": "act1-q-beira-of-the-rotten-pack",
       "name": {
-        "en": "Reaching Clearfell"
+        "en": "Beira of the Rotten Pack"
+      },
+      "notes": {
+        "en": "Zone: Clearfell"
       },
       "rewards": [
         {
-          "kind": "gem",
+          "kind": "resistance",
           "description": {
-            "en": "Uncut Skill Gem (Level 1)"
+            "en": "+10% Cold Resistance"
           }
         }
       ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act1-q-treacherous-ground",
+      "id": "act1-q-the-crowbell",
       "name": {
-        "en": "Treacherous Ground"
+        "en": "The Crowbell"
       },
       "notes": {
-        "en": "Optional quest."
+        "en": "Zone: Hunting Grounds"
       },
       "rewards": [
-        {
-          "kind": "other",
-          "description": {
-            "en": "100 Gold"
-          }
-        },
-        {
-          "kind": "gem",
-          "description": {
-            "en": "Uncut Support Gem"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-secrets-in-the-dark",
-      "name": {
-        "en": "Secrets in the Dark"
-      },
-      "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "Runed Spikes"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-the-mysterious-shade",
-      "name": {
-        "en": "The Mysterious Shade"
-      },
-      "notes": {
-        "en": "No reward listed by source."
-      },
-      "rewards": [],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-finding-the-forge",
-      "name": {
-        "en": "Finding the Forge"
-      },
-      "notes": {
-        "en": "Optional quest. Unlocks the Salvage Bench (per source). Reward not named by source."
-      },
-      "rewards": [],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-the-lost-lute",
-      "name": {
-        "en": "The Lost Lute"
-      },
-      "notes": {
-        "en": "Optional quest."
-      },
-      "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "Book of Specialisation"
-          }
-        },
         {
           "kind": "passive-point",
           "description": {
@@ -226,125 +41,157 @@
           }
         },
         {
-          "kind": "other",
-          "description": {
-            "en": "2 Passive Respec Points"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-sorrow-among-stones",
-      "name": {
-        "en": "Sorrow Among Stones"
-      },
-      "rewards": [
-        {
           "kind": "gem",
           "description": {
-            "en": "Uncut Support Gem"
+            "en": "Level 3 Skill Gem"
           }
         }
       ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act1-q-ominous-altars",
+      "id": "act1-q-the-king-in-the-mists",
       "name": {
-        "en": "Ominous Altars"
+        "en": "The King in the Mists"
       },
       "notes": {
-        "en": "Optional quest. Source also shows a spirit draught icon, not named."
-      },
-      "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "Ruby Charm"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-the-trail-of-corruption",
-      "name": {
-        "en": "The Trail of Corruption"
-      },
-      "rewards": [
-        {
-          "kind": "gem",
-          "description": {
-            "en": "Uncut Skill Gem (Level 5)"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-the-mad-wolf-of-ogham",
-      "name": {
-        "en": "The Mad Wolf of Ogham"
-      },
-      "rewards": [
-        {
-          "kind": "gem",
-          "description": {
-            "en": "Uncut Support Gem"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-the-hunt-begins",
-      "name": {
-        "en": "The Hunt Begins"
-      },
-      "notes": {
-        "en": "Optional quest. No reward listed by source."
-      },
-      "rewards": [],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-blank-runes",
-      "name": {
-        "en": "Blank Runes"
-      },
-      "notes": {
-        "en": "Optional quest."
-      },
-      "rewards": [
-        {
-          "kind": "item",
-          "description": {
-            "en": "Lesser Desert Rune"
-          }
-        }
-      ],
-      "origin": "own",
-      "verified": false
-    },
-    {
-      "id": "act1-q-cracks-in-the-earth",
-      "name": {
-        "en": "Cracks in the Earth"
+        "en": "Zone: Freythorn"
       },
       "rewards": [
         {
           "kind": "other",
           "description": {
-            "en": "100 Gold"
+            "en": "+30 Spirit"
           }
-        },
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-return-una-s-lute-to-una",
+      "name": {
+        "en": "Return Una's Lute to Una"
+      },
+      "notes": {
+        "en": "Zone: Ogham Farmlands"
+      },
+      "rewards": [
+        {
+          "kind": "passive-point",
+          "description": {
+            "en": "2 Passive Skill Points"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-return-renly-s-tools",
+      "name": {
+        "en": "Return Renly's Tools"
+      },
+      "notes": {
+        "en": "Zone: Ogham Village"
+      },
+      "rewards": [
+        {
+          "kind": "other",
+          "description": {
+            "en": "Salvage Bench"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-candlemass-the-living-rite",
+      "name": {
+        "en": "Candlemass, the Living Rite"
+      },
+      "notes": {
+        "en": "Zone: Ogham Manor"
+      },
+      "rewards": [
+        {
+          "kind": "other",
+          "description": {
+            "en": "+20 Maximum Life"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-renly-after-killing-the-miller",
+      "name": {
+        "en": "Renly (after killing The Miller)"
+      },
+      "notes": {
+        "en": "Zone: Clearfell Encampment"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 1 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-campsite",
+      "name": {
+        "en": "Campsite"
+      },
+      "notes": {
+        "en": "Zone: Clearfell"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 1 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-the-devourer",
+      "name": {
+        "en": "The Devourer"
+      },
+      "notes": {
+        "en": "Zone: The Mud Burrow"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 2 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-renly-after-killing-the-devourer",
+      "name": {
+        "en": "Renly (after killing The Devourer)"
+      },
+      "notes": {
+        "en": "Zone: Clearfell Encampment"
+      },
+      "rewards": [
         {
           "kind": "gem",
           "description": {
@@ -353,59 +200,273 @@
         }
       ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act1-q-ancient-beacons",
+      "id": "act1-q-areagne-the-forgotten-witch",
       "name": {
-        "en": "Ancient Beacons"
+        "en": "Areagne, the Forgotten Witch"
       },
       "notes": {
-        "en": "No reward listed by source."
+        "en": "Zone: The Grelwood"
       },
-      "rewards": [],
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem"
+          }
+        }
+      ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act1-q-the-runeseeker",
+      "id": "act1-q-brambleghast",
       "name": {
-        "en": "The Runeseeker"
+        "en": "Brambleghast"
+      },
+      "notes": {
+        "en": "Zone: The Grelwood"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 2 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-the-rust-king",
+      "name": {
+        "en": "The Rust King"
+      },
+      "notes": {
+        "en": "Zone: The Red Vale"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 3 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-the-rotten-druid",
+      "name": {
+        "en": "The Rotten Druid"
+      },
+      "notes": {
+        "en": "Zone: The Grim Tangle"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-sarcophagus",
+      "name": {
+        "en": "Sarcophagus"
+      },
+      "notes": {
+        "en": "Zone: Cemetery of the Eternals"
       },
       "rewards": [
         {
           "kind": "item",
           "description": {
-            "en": "Verisium x30"
+            "en": "Iron Ring or Lazuli Ring"
           }
         }
       ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act1-q-grim-portents",
+      "id": "act1-q-haunted-treasure",
       "name": {
-        "en": "Grim Portents"
+        "en": "Haunted Treasure"
       },
       "notes": {
-        "en": "Optional quest. Source page had incomplete details; check in game. No reward listed by source."
+        "en": "Zone: Tomb of the Consort"
       },
-      "rewards": [],
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem"
+          }
+        }
+      ],
       "origin": "own",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "act1-q-grave-tidings",
+      "id": "act1-q-forgotten-riches",
       "name": {
-        "en": "Grave Tidings"
+        "en": "Forgotten Riches"
       },
       "notes": {
-        "en": "Optional quest. Source page had incomplete details; check in game. No reward listed by source."
+        "en": "Zone: Mausoleum of the Praetor"
       },
-      "rewards": [],
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem"
+          }
+        }
+      ],
       "origin": "own",
-      "verified": false
+      "verified": true
+    },
+    {
+      "id": "act1-q-lachlann",
+      "name": {
+        "en": "Lachlann"
+      },
+      "notes": {
+        "en": "Zone: Cemetery of the Eternals"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 3 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-dryadic-ritual",
+      "name": {
+        "en": "Dryadic Ritual"
+      },
+      "notes": {
+        "en": "Zone: Hunting Grounds"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-crop-circle",
+      "name": {
+        "en": "Crop Circle"
+      },
+      "notes": {
+        "en": "Zone: Ogham Farmlands"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 4 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-salvage-bench-chest",
+      "name": {
+        "en": "Salvage Bench Chest"
+      },
+      "notes": {
+        "en": "Zone: Ogham Village"
+      },
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Artificer's Orb + Blank Rune"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-renly-exchange-blank-rune",
+      "name": {
+        "en": "Renly (exchange blank rune)"
+      },
+      "notes": {
+        "en": "Zone: Clearfell Encampment"
+      },
+      "rewards": [
+        {
+          "kind": "item",
+          "description": {
+            "en": "Lesser Rune of your choice"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-leitis-after-the-executioner",
+      "name": {
+        "en": "Leitis (after The Executioner)"
+      },
+      "notes": {
+        "en": "Zone: Clearfell Encampment"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Level 5 Skill Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
+    },
+    {
+      "id": "act1-q-the-gallows",
+      "name": {
+        "en": "The Gallows"
+      },
+      "notes": {
+        "en": "Zone: The Manor Ramparts"
+      },
+      "rewards": [
+        {
+          "kind": "gem",
+          "description": {
+            "en": "Uncut Support Gem"
+          }
+        }
+      ],
+      "origin": "own",
+      "verified": true
     }
   ]
 }
